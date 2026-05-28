@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ssh": {
+      "command": "node",
+      "args": ["/absolute/path/to/linux-ssh-mcp/build/index.js"],
+      "env": {
+        "NODE_NO_WARNINGS": "1"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "linux-ssh-mcp",
+  "version": "1.0.0",
+  "description": "MCP server giving AI assistants secure SSH and SFTP access to any Linux server",
+  "main": "build/index.js",
+  "type": "module",
+  "bin": {
+    "linux-ssh-mcp": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node build/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ssh",
+    "sftp",
+    "linux",
+    "remote",
+    "claude",
+    "copilot"
+  ],
+  "author": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "dotenv": "^17.3.1",
+    "ssh2": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/ssh2": "^1.11.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}
